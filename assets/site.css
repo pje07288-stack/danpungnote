@@ -744,3 +744,13 @@ body:has(#buffPill:checked) .buff-included,body:has(#buffBless:checked) .buff-in
 /* 퀘스트 펼침 메뉴 (퀘스트 800 · 돈 되는 퀘스트): 오른쪽 끝에 맞춤. 좁은 화면에서는 그림을 빼서 전보다 넓어지지 않게 */
 .nav-pop[id="questMenu"]{left:auto;right:0}
 @media (max-width:960px){.nav-menu-btn[aria-controls="questMenu"]>.icon:first-child{display:none}}
+/* 첫 화면 카드가 넷이라 두 줄로 (2026-12-01) */
+@media (min-width:961px){.tool-grid.is-two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 코디·직업체험 메뉴. 칸이 늘어서 좁아질수록 글과 그림을 차례로 줄임 */
+@media (max-width:1180px){.main-nav .nav-codi span{display:none}}
+@media (max-width:1060px){.main-nav a>.icon,.nav-menu-btn>.icon:first-child{display:none}}
+@media (min-width:641px) and (max-width:960px){.main-nav{gap:0}.main-nav>a,.nav-menu-btn{padding:0 10px}.brand-sub{display:none}}
+@media (min-width:641px) and (max-width:780px){.main-nav>a,.nav-menu-btn{padding:0 6px;font-size:14px}.site-header .container{gap:8px}}
+@media (max-width:640px){.main-nav .nav-codi{display:none}}
+@media (max-width:560px){.brand-text{display:none}}
+.main-nav .nav-codi span{margin-left:-6px}

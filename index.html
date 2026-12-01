@@ -7,10 +7,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="naver-site-verification" content="3a94a5de89659785e5992e373dac759fe9b00f42">
 <title>단풍수첩: 메이플랜드 계산기와 몬스터 정보</title>
-<meta name="description" content="단풍수첩은 메이플랜드 모험 수첩이에요. 필요 명중·몬파·주차·스공 효율 계산기, 돈 되는 주문서 퀘스트 정리와 몬스터 579종·맵 741곳·아이템 2,588개 정보를 한곳에서 확인해요.">
+<meta name="description" content="단풍수첩은 메이플랜드 모험 수첩이에요. 필요 명중·스공 효율 계산기, 퀘스트 스페셜리스트 동선, 돈 되는 주문서 퀘스트 정리와 몬스터 579종·맵 741곳·아이템 2,588개 정보를 한곳에서 확인해요.">
 <meta property="og:site_name" content="단풍수첩">
 <meta property="og:title" content="단풍수첩 · 메이플랜드 모험 수첩">
-<meta property="og:description" content="필요 명중·몬파·스공 효율 계산기, 돈 되는 주문서 퀘스트, 몬스터·맵·아이템 드랍 정보를 한곳에서.">
+<meta property="og:description" content="필요 명중·스공 효율 계산기, 퀘스트 스페셜리스트 동선, 돈 되는 주문서 퀘스트, 몬스터·맵·아이템 드랍 정보를 한곳에서.">
 <link rel="canonical" href="https://danpungnote.com/">
 <meta property="og:url" content="https://danpungnote.com/">
 <meta property="og:image" content="https://danpungnote.com/og-image.jpg">
@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <!-- Pretendard: 쓰는 글자 조각만 받는 공식 가변 폰트 (OFL) -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/site.css?v=80b7614f">
+<link rel="stylesheet" href="assets/site.css?v=496b7b3a">
 <script src="assets/search.js?v=f9609323" defer></script>
 <script src="assets/nav.js?v=f9609323" defer></script>
 <script src="assets/sprite.js?v=f9609323" defer></script>
@@ -48,7 +48,6 @@
         <button type="button" class="nav-menu-btn" aria-expanded="false" aria-controls="calcMenu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2m3 0h2M8 15h2m3 0h2"/></svg>계산기<svg class="icon nav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="nav-pop" id="calcMenu" hidden>
           <a href="hit/">명중 계산기</a>
-          <a href="monpa/">몬파·주차 계산기</a>
           <a href="stat/">효율 계산기</a>
         </div>
       </div>
@@ -58,10 +57,11 @@
       <div class="nav-menu">
         <button type="button" class="nav-menu-btn" aria-expanded="false" aria-controls="questMenu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h11a2 2 0 0 1 2 2v1h-4M7 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7M7 4a2 2 0 0 1 2 2v1M9 11h6M9 15h4"/></svg>퀘스트<svg class="icon nav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="nav-pop" id="questMenu" hidden>
-          <a href="quest800/">퀘스트 800</a>
+          <a href="quest800/">퀘스트 스페셜리스트</a>
           <a href="quest/">돈 되는 퀘스트</a>
         </div>
       </div>
+      <a class="nav-codi" href="https://codi.danpungnote.com/" aria-label="코디·직업체험 (단풍옷장)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6.5a2 2 0 1 1 3 1.7c-.6.4-1 .9-1 1.6V11M12 11l-8.5 6.2c-.8.6-.4 1.8.6 1.8h15.8c1 0 1.4-1.2.6-1.8z"/></svg>코디<span>·직업체험</span></a>
     </nav>
     <button type="button" class="search-open" id="searchOpen" aria-label="통합 검색 (단축키 /)" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>검색</span><kbd>/</kbd></button>
     <a class="yt-btn" href="https://www.youtube.com/@danpungnote" target="_blank" rel="noopener" title="단풍노트 유튜브 채널" aria-label="단풍노트 유튜브 채널 (새 창)"><svg class="yt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8z" fill="currentColor"/><path d="m10 15 5.2-3L10 9z" fill="#FF0033"/></svg><span>유튜브</span></a>
@@ -77,35 +77,23 @@
   <div class="container">
     <span class="hero-kicker"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#leaf"/></svg>MAPLELAND ADVENTURE NOTE</span>
     <h1><span class="nowrap">메이플랜드 모험에</span> <span class="nowrap">필요한 계산,</span><br><em>단풍수첩</em>에서 바로!</h1>
-    <p><span class="nowrap">필요 명중, 몬파·주차,</span> <span class="nowrap">스공 효율, 돈 되는 퀘스트까지.</span><br><span class="nowrap">몬스터 579종 · 맵 741곳 ·</span> <span class="nowrap">아이템 2,588개 정보도 함께.</span></p>
+    <p><span class="nowrap">필요 명중, 스공 효율,</span> <span class="nowrap">퀘스트 스페셜리스트까지.</span><br><span class="nowrap">몬스터 579종 · 맵 741곳 ·</span> <span class="nowrap">아이템 2,588개 정보도 함께.</span></p>
   </div>
 </section>
 
 <main id="main">
   <div class="container">
-    <nav class="tool-grid" id="tools" aria-label="도구 바로가기">
+    <nav class="tool-grid is-two" id="tools" aria-label="도구 바로가기">
       <a class="tool-card" href="hit/">
         <span class="tool-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span>
         <span class="tool-title">명중 계산기</span>
         <span class="tool-desc">몬스터 579종의 필요 명중</span>
         <svg class="icon tool-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
       </a>
-      <a class="tool-card" href="monpa/">
-        <span class="tool-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v13H4zM8 3v6m8-6v6M4 10h16"/></svg></span>
-        <span class="tool-title">몬파 계산기</span>
-        <span class="tool-desc">예상 레벨 · 주차 시작 조건</span>
-        <svg class="icon tool-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-      </a>
       <a class="tool-card" href="stat/">
         <span class="tool-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6-9 9H5v-6zM12 6l6 6"/></svg></span>
         <span class="tool-title">효율 계산기</span>
         <span class="tool-desc">스공 · 주스탯·공격력 1당 효율</span>
-        <svg class="icon tool-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-      </a>
-      <a class="tool-card is-new" href="quest/">
-        <span class="tool-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h11a2 2 0 0 1 2 2v1h-4M7 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7M7 4a2 2 0 0 1 2 2v1M9 11h6M9 15h4"/></svg></span>
-        <span class="tool-title">돈 되는 퀘스트 <span class="tag-new">NEW</span></span>
-        <span class="tool-desc">주문서 퀘스트 손익 · 추천 · 동선</span>
         <svg class="icon tool-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
       </a>
       <a class="tool-card" href="mob/">
@@ -122,8 +110,8 @@
       </a>
       <a class="tool-card is-new is-wide" href="quest800/">
         <span class="tool-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg></span>
-        <span class="tool-title">퀘스트 800 동선 <span class="tag-new">NEW</span></span>
-        <span class="tool-desc">퀘스트 스페셜리스트 800개를 깨는 순서 · 장보기 · 공략을 보면서 체크</span>
+        <span class="tool-title">퀘스트 스페셜리스트 <span class="tag-new">NEW</span></span>
+        <span class="tool-desc">퀘스트 800개를 깨는 순서 · 장보기 · 공략을 보면서 체크</span>
         <svg class="icon tool-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
       </a>
       <a class="tool-card is-new is-wide" href="https://codi.danpungnote.com/">

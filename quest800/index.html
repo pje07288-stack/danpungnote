@@ -4,10 +4,10 @@
 <script>(function(){try{var t=localStorage.getItem("maple-theme");document.documentElement.dataset.theme=(t==="light"||t==="dark")?t:("dark")}catch(e){document.documentElement.dataset.theme="dark"}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>퀘스트 800 동선 체크리스트 | 단풍수첩</title>
+<title>퀘스트 스페셜리스트 · 메이플랜드 퀘스트 800개 동선 | 단풍수첩</title>
 <meta name="description" content="메이플랜드 퀘스트 스페셜리스트 800개를 깨는 순서를 정리했어요. 대륙별로 받아 둘 것, 미리 살 것, 사냥할 것을 체크하면서 따라 하세요.">
 <meta property="og:site_name" content="단풍수첩">
-<meta property="og:title" content="퀘스트 800 동선 체크리스트 | 단풍수첩">
+<meta property="og:title" content="퀘스트 스페셜리스트 · 메이플랜드 퀘스트 800개 동선 | 단풍수첩">
 <meta property="og:description" content="메이플랜드 퀘스트 스페셜리스트 800개를 깨는 순서를 정리했어요. 대륙별로 받아 둘 것, 미리 살 것, 사냥할 것을 체크하면서 따라 하세요.">
 <link rel="canonical" href="https://danpungnote.com/quest800/">
 <meta property="og:url" content="https://danpungnote.com/quest800/">
@@ -137,6 +137,16 @@
 @media (max-width:350px){.site-header .yt-btn{display:none}}
 .nav-pop[id="questMenu"]{left:auto;right:0}
 @media (max-width:960px){.nav-menu-btn[aria-controls="questMenu"]>.icon:first-child{display:none}}
+@media (max-width:1180px){.main-nav .nav-codi span{display:none}}
+@media (max-width:1060px){.main-nav a>.icon,.nav-menu-btn>.icon:first-child{display:none}}
+@media (min-width:641px) and (max-width:960px){.main-nav{gap:0}
+.main-nav>a,.nav-menu-btn{padding:0 10px}
+.brand-sub{display:none}}
+@media (min-width:641px) and (max-width:780px){.main-nav>a,.nav-menu-btn{padding:0 6px;font-size:14px}
+.site-header .container{gap:8px}}
+@media (max-width:640px){.main-nav .nav-codi{display:none}}
+@media (max-width:560px){.brand-text{display:none}}
+.main-nav .nav-codi span{margin-left:-6px}
 .site-header,.site-footer,.search-dialog{font-family:var(--s-font-body);font-size:16px;line-height:1.55;word-break:keep-all}
 .site-header{position:relative} .site-header .container,.site-footer .container{max-width:1140px;margin:0 auto;padding:0 24px}
 body.q8site{margin:0;padding:0} .q8site img{max-width:100%} .q8site .wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))} .q8site .hero .q8brand{display:none}
@@ -500,7 +510,6 @@ main > section .row.done:not(.open) .skipbtn { display: none; } main > section .
         <button type="button" class="nav-menu-btn" aria-expanded="false" aria-controls="calcMenu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2m3 0h2M8 15h2m3 0h2"/></svg>계산기<svg class="icon nav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="nav-pop" id="calcMenu" hidden>
           <a href="../hit/">명중 계산기</a>
-          <a href="../monpa/">몬파·주차 계산기</a>
           <a href="../stat/">효율 계산기</a>
         </div>
       </div>
@@ -510,10 +519,11 @@ main > section .row.done:not(.open) .skipbtn { display: none; } main > section .
       <div class="nav-menu">
         <button type="button" class="nav-menu-btn" aria-expanded="false" aria-controls="questMenu" aria-current="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h11a2 2 0 0 1 2 2v1h-4M7 4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7M7 4a2 2 0 0 1 2 2v1M9 11h6M9 15h4"/></svg>퀘스트<svg class="icon nav-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div class="nav-pop" id="questMenu" hidden>
-          <a href="../quest800/">퀘스트 800</a>
+          <a href="../quest800/">퀘스트 스페셜리스트</a>
           <a href="../quest/">돈 되는 퀘스트</a>
         </div>
       </div>
+      <a class="nav-codi" href="https://codi.danpungnote.com/" aria-label="코디·직업체험 (단풍옷장)"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6.5a2 2 0 1 1 3 1.7c-.6.4-1 .9-1 1.6V11M12 11l-8.5 6.2c-.8.6-.4 1.8.6 1.8h15.8c1 0 1.4-1.2.6-1.8z"/></svg>코디<span>·직업체험</span></a>
     </nav>
     <button type="button" class="search-open" id="searchOpen" aria-label="통합 검색 (단축키 /)" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>검색</span><kbd>/</kbd></button>
     <a class="yt-btn" href="https://www.youtube.com/@danpungnote" target="_blank" rel="noopener" title="단풍노트 유튜브 채널" aria-label="단풍노트 유튜브 채널 (새 창)"><svg class="yt-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8z" fill="currentColor"/><path d="m10 15 5.2-3L10 9z" fill="#FF0033"/></svg><span>유튜브</span></a>
@@ -529,7 +539,7 @@ main > section .row.done:not(.open) .skipbtn { display: none; } main > section .
   <header class="hero">
     <div class="q8brand"><img src="ui/logo.svg" alt="" width="34" height="34"><span><em>단풍</em>수첩</span></div>
     <div class="hero-top">
-      <h1>퀘스트 <em>800</em> 동선</h1>
+      <h1>퀘스트 <em>스페셜리스트</em></h1>
       <div class="tally"><b id="hnum">0<small>/ 0</small></b><span id="hsub">깬 퀘스트</span></div>
     </div>
     <div class="voyage"><div id="hfill"></div></div>
