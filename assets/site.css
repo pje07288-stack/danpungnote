@@ -741,3 +741,6 @@ body:has(#buffPill:checked) .buff-included,body:has(#buffBless:checked) .buff-in
 @media (max-width:640px){.site-header .yt-btn{width:38px;height:38px}}
 @media (max-width:420px){.site-header .yt-btn,.search-open,.theme-toggle{width:34px;height:34px;border-radius:10px}.site-header .yt-btn .yt-icon{width:18px;height:18px}.main-nav a,.nav-menu-btn{padding:0 3px}}
 @media (max-width:350px){.site-header .yt-btn{display:none}}
+/* 퀘스트 펼침 메뉴 (퀘스트 800 · 돈 되는 퀘스트): 오른쪽 끝에 맞춤. 좁은 화면에서는 그림을 빼서 전보다 넓어지지 않게 */
+.nav-pop[id="questMenu"]{left:auto;right:0}
+@media (max-width:960px){.nav-menu-btn[aria-controls="questMenu"]>.icon:first-child{display:none}}
